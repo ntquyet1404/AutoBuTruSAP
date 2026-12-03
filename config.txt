@@ -1,0 +1,4 @@
+status=ALLOW
+latest_version=1.0.0
+message=Cong cu dang tam ngung hoat dong. Vui long lien he tac gia Nguyen Tien Quyet.
+download_url=https://github.com/ntquyet1404/AutoBuTruSAP/raw/main/Auto_BuTru_1NNT_v1.0.0.xlsm
